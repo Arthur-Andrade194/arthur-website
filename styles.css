@@ -659,3 +659,5 @@ a {
     padding: 48px 0 72px;
   }
 }
+
+.project-image { object-fit: contain; background: #f5f7f5; }
