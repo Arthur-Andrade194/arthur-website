@@ -13,7 +13,7 @@ const translations = {
     heroText: "Soy profesional de compliance con experiencia en seguros, obligaciones regulatorias australianas, protección de datos (CIPP/E) y controles internos.", viewWork: "Ver mis proyectos", getInTouch: "Hablemos", location: "En Madrid", photoHint: "Añade tu foto como <b>photo.jpg</b>",
     aboutLabel: "SOBRE MÍ", credentialsTitle: "Certificación", aboutLead: "El buen gobierno ayuda a las personas a dar lo mejor de sí. Aporto estructura, claridad y una perspectiva humana al cumplimiento y la auditoría.",
     workEyebrow: "IDEAS EN ACCIÓN", workTitle: "Proyectos", workIntro: "Algunos proyectos, herramientas e ideas que estoy creando y compartiendo.", projectType1: "HERRAMIENTA · CUMPLIMIENTO", projectType2: "RECURSOS · AUDITORÍA INTERNA", projectType3: "NOTAS · GOBIERNO", project1: "Notify-Time | Know what’s due. Know when.", project2: "Kit de preparación para auditorías", project3: "Notas sobre riesgos y gobierno", projectDesc1: "Calculadora de plazos de notificación para GDPR, NIS2, DORA y la Ley de IA.", projectDesc2: "Plantillas sencillas para preparar auditorías con foco y utilidad.", projectDesc3: "Ideas breves para mejorar las conversaciones sobre riesgos.",
-    contactEyebrow: "¿TIENES UNA PREGUNTA O IDEA?", contactTitle: "Hagamos algo<br /><em>que importe.</em>", contactText: "Me encantará conversar sobre cumplimiento, auditoría, gobierno y proyectos con impacto.", emailMe: "Escríbeme", cvLink: "CV (PDF en español)"
+    contactEyebrow: "¿TIENES UNA PREGUNTA O IDEA?", contactTitle: "Hagamos algo<br /><em>que importe.</em>", contactText: "Contáctame:", emailMe: "Escríbeme", cvLink: "CV (PDF en español)"
   },
   pt: {
     brand: "Arthur A. West", navAbout: "Sobre mim", navWork: "Projetos", navContact: "Contacto",
@@ -21,7 +21,7 @@ const translations = {
     heroText: "Profissional de compliance com experiência em seguros, obrigações regulamentares, proteção de dados e controlos internos.", viewWork: "Conheça o meu trabalho", getInTouch: "Entre em contacto", location: "Em Madrid", photoHint: "Adicione a sua foto como <b>photo.jpg</b>",
     aboutLabel: "SOBRE MIM", credentialsTitle: "Certificação", aboutLead: "Uma boa governança deve ajudar as pessoas a fazer o seu melhor. Trago estrutura, clareza e uma perspetiva humana à conformidade e à auditoria.",
     workEyebrow: "IDEIAS EM AÇÃO", workTitle: "Projetos", workIntro: "Alguns projetos, ferramentas e perspetivas que estou a criar e a partilhar.", projectType1: "FERRAMENTA · CONFORMIDADE", projectType2: "KIT · AUDITORIA INTERNA", projectType3: "NOTAS · GOVERNANÇA", project1: "Notify-Time | Know what’s due. Know when.", project2: "Kit de preparação para auditorias", project3: "Notas sobre risco e governança", projectDesc1: "Calculadora de prazos de notificação para GDPR, NIS2, DORA e o Regulamento da IA.", projectDesc2: "Modelos simples para uma preparação mais focada e útil.", projectDesc3: "Reflexões breves para melhorar as conversas sobre risco.",
-    contactEyebrow: "TEM UMA PERGUNTA OU IDEIA?", contactTitle: "Vamos criar algo<br /><em>com significado.</em>", contactText: "Terei todo o gosto em conversar sobre conformidade, auditoria, governança e projetos com impacto.", emailMe: "Envie-me um email", cvLink: "CV (PDF em espanhol)"
+    contactEyebrow: "TEM UMA PERGUNTA OU IDEIA?", contactTitle: "Vamos criar algo<br /><em>com significado.</em>", contactText: "Contacte-me:", emailMe: "Envie-me um email", cvLink: "CV (PDF em espanhol)"
   }
 };
 
