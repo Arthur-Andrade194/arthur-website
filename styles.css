@@ -179,6 +179,7 @@ a {
   height:430px;
   position:relative;
   background:var(--green);
+  border-radius:50% / 44%;
   overflow:hidden
 }
 .portrait-frame>img {
