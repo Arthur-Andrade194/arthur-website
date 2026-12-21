@@ -668,3 +668,72 @@ a {
 .footer-inner { position: relative; }
 .footer-links { position: absolute; left: 50%; transform: translateX(-50%); }
 @media (max-width: 700px) { .footer-links { position: static; transform: none; } }
+
+
+/* Professional experience logos */
+.experience-section {
+  background: var(--white);
+  border-top: 1px solid var(--line);
+}
+.experience {
+  padding: 48px 0 58px;
+}
+.experience-title {
+  margin: 0 0 34px;
+  text-align: center;
+  font: 600 clamp(26px, 3vw, 36px)/1.2 Manrope, sans-serif;
+  letter-spacing: -.05em;
+}
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+}
+.experience-item {
+  min-width: 0;
+  padding: 0 20px;
+  text-align: center;
+}
+.experience-item + .experience-item {
+  border-left: 1px solid var(--line);
+}
+.experience-logo {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+}
+.experience-logo img {
+  display: block;
+  max-width: 100%;
+  max-height: 66px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+.experience-item:nth-child(3) .experience-logo {
+  background: #747a75;
+  border-radius: 4px;
+}
+.experience-item p {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+@media (max-width: 760px) {
+  .experience {
+    padding: 42px 0 48px;
+  }
+  .experience-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 24px;
+  }
+  .experience-item {
+    padding: 0 12px;
+  }
+  .experience-item:nth-child(3) {
+    border-left: 0;
+  }
+}
